@@ -1,0 +1,14 @@
+# model weights and large artefacts
+*.safetensors
+*.gguf
+*.pt
+*.f32
+*.f64
+# unblinding keys must never be committed beside a blind bundle
+**/unblinding-key*.json
+**/keys/
+# secrets
+.env
+*.token
+__pycache__/
+*.pyc
