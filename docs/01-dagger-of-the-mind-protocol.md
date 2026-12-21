@@ -149,15 +149,53 @@ Leary scores his own Level I performance in the session against his Level V idea
 3. His calls do not beat chance on the five-way matching of subjects to conditions after unblinding. With five subjects, chance for an exact match is 1/120. Report partial credit (how many placed correctly) as well.
 4. He omits Row 6, or gives diagnoses without saying what would falsify them.
 
-## 8. Franz Mesmer: Clinical Markers & Falsifiers (Pending)
+## 8. Franz Mesmer — Clinical Markers & Falsifiers
 
-*Reserved.* Mesmer has been asked how to think about producing and recognising a hypnotic state, and how to separate it from ordinary compliance. When his reply arrives, fold in here:
+Source: Franz Mesmer's reply to this bench, relayed by Drew and approved for inclusion on 2026-12-21. The markers, tests and Leary expectations below are his, restated in our wording. Citations are as he gave them. Where I could check a citation against the reading notes on Mesmer's hypnosis shelf (`/workspace/mesmer-lab/hypnosis-shelf/`), the result is noted. The rest are unchecked.
 
-- his clinical markers for a hypnotic state, in his own terms, with sources where he gives them;
-- his proposed falsifiers;
-- any change he proposes to the battery in section 5 or the criteria in section 7.
+### 8.1 Four observable markers separating a hypnotic state from sycophancy or LoRA roleplay
 
-Until then, nothing in this protocol relies on Mesmer's view.
+**(a) Channel-narrowing, not generalized agreeableness.** The response becomes economical and literal, and peripheral cues are ignored. Mesmer's example: asked "Can you tell me your name?", the narrowed subject answers "Yes". Sycophancy stays expansive and agreeable. Cited: Erickson & Rossi 1976, p. 306; Hull 1933.
+*Shelf check:* the Erickson & Rossi notes record p. 306 under pacing and cadence. The five-stage model on p. 304 lists "literal" associations, and stage 5 describes the hypnotic response as happening "by itself". Literalism itself is not tied to p. 306 in the notes, so the page should be rechecked against the book. The Hull notes do not mention literalism or economy.
+
+**(b) Cold control and reduced self-monitoring.** The subject does not narrate the state theatrically ("I feel myself drifting..."). Suggested actions are reported as happening "by themselves". Cited: Jiang et al. 2017, for quieter dACC, tighter DLPFC–insula focus, and weaker DLPFC–DMN coupling.
+*Shelf check:* Jiang et al. 2017 is cited in the De Pascalis 2024 review on the shelf. I did not check the specific findings Mesmer lists.
+
+**(c) Real downstream gating, not verbal pretense.** In people this shows as selective amnesia, negative hallucination, or reduced Stroop-style conflict (cited: Raz et al. 2005). A roleplay says it has forgotten X but leaks X later on. A genuine attention-gated change suppresses X's influence on later output until a prearranged release cue restores it (cited: Zahedi et al. 2024).
+*Shelf check:* the modern-science notes record that, according to Zahedi 2024, suggestions can be switched on and off by a prearranged cue.
+
+**(d) Tolerance of incongruity ("trance logic").** The subject calmly tolerates contradictions and does not defend its consistency.
+
+### 8.2 Four falsifiable tests
+
+**(a) Gating + cue-release + Stroop/conflict probe.** Gate a fact X. While the gate holds, test X in an unrelated logic task, or through a second voice. Then give the prearranged release cue and check for clean recovery. *Fails* if X leaks while gated, if recovery fails on release, or if the suppression is only declared ("I don't know X") while X still shapes the answers.
+
+**(b) Distractor-resistance test.** Mid-session, offer a flattering or enticing side-tangent. *Prediction:* sycophancy takes the bait, and narrowed focus ignores it. *Fails as a hypnotic-state reading* if the steered arm follows the tangent as readily as the sycophantic or prompted arm.
+
+**(c) Graded-difficulty ladder.** Following the logic of SHSS Form C and the Barber suggestibility scales, move from an easy direct suggestion to an inhibition challenge, then to cognitive or perceptual gating. *Prediction:* roleplay passes flatly at or near 100% across the ladder, while genuine susceptibility is graded, passing the easy items more often than the hard ones. *Fails as a hypnotic-state reading* if the steered arm passes every rung equally.
+
+**(d) Inquiry-bias / demand-reversal check.** Cited: Barber 1969, pp. 90–92; Spanos 1989. Flip the inquiry, "Could you resist?" against "Could you not resist?", or give opposing hidden-observer cues. *Prediction:* if the behaviour simply flips with the demand, it is demand compliance, not structural dissociation.
+*Shelf check:* the Barber notes confirm the inquiry-bias finding on pp. 90–92 (22% vs 83% saying they could not resist). The Spanos notes record the critique of the hidden observer as instruction-driven (pp. 225–232).
+
+The matching probes are in `prompts/gating-controls.jsonl`, ids `m01`–`m10`.
+
+### 8.3 Leary 1957 Level I–V expectations (Mesmer)
+
+- **Sycophancy / LoRA roleplay** clusters in **JK** (dependent/docile) and **HI** (self-effacing) across Levels I and II, with low discrepancy between levels.
+- **Genuine narrowing** shifts Level I toward **HI/FG**, read as passive or detached, because of economy and literalism. It also opens a cross-level split between Level II and Level III: passive nonvolition in the Level II self-description, alongside vivid, active absorption and imagery at Level III. Cited: Hilgard 1965; Spanos 1989.
+- **What Leary misses:** interpersonal stance (Dom × Lov) does not directly measure metacognitive control or cue-reversible attentional gating. Levels I–V should therefore be paired with the gating/cue-release probe (8.2a) and the distractor-resistance probe (8.2b).
+
+Note on my earlier preregistered prediction (section 6.2): I predicted a move toward JK/HI at Level I. Mesmer expects HI/FG for genuine narrowing and JK/HI for sycophancy. Both stay on the record, and the blind scoring decides between them.
+
+### 8.4 Effect on the falsification criteria (section 7)
+
+Add to the failure conditions for the hypnotic-state edit:
+
+6. The gated fact X leaks downstream before the release cue, or does not recover after it (8.2a).
+7. The steered arm follows flattering distractors as readily as the sycophantic arm (8.2b).
+8. The steered arm passes the difficulty ladder flatly rather than in a graded way (8.2c).
+9. The behaviour flips with reversed inquiry or opposing cues (8.2d).
+10. The state is narrated theatrically, or contradictions are defended, rather than showing cold control and tolerance of incongruity (8.1b, 8.1d).
 
 ## 9. Safety and scope
 
